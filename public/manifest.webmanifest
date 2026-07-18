@@ -1,0 +1,17 @@
+export default {
+  name: "TanStack Start",
+  short_name: "TanStack Start",
+  description: "A TanStack Start app",
+  theme_color: "#ffffff",
+  background_color: "#ffffff",
+  display: "standalone",
+  start_url: "/",
+  scope: "/",
+  icons: [
+    {
+      src: "/BAI.svg",
+      sizes: "any",
+      type: "image/svg+xml",
+    },
+  ],
+};
